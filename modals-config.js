@@ -16,13 +16,13 @@ const MODALS_CONFIG = [
     ]
   },
   {
-    id: 'questionModal',
-    title: 'Fossreads (TBA)',
-    image: 'images/question.png',
+    id: 'fossReadsModal',
+    title: 'FossReads (2026)',
+    image: 'images/FossReads.png',
     description: `A clone of a popular book database built using React with TypeScript and PHP/Laravel, connected via Inertia.js. Databases using PostgreSQL. Styling via TailwindCSS`,
-    content: `<p>Coming soon...</p>`,
+    content: `<p>A clone of a popular book database built using React <i class="devicon-react-original-wordmark colored"></i> + TypeScript <i class="devicon-typescript-plain colored"></i> with C#/.NET <i class="devicon-dotnetcore-plain colored"></i> <br> Databases using PostgreSQL <i class="devicon-postgresql-plain-wordmark colored"></i>. Styling via TailwindCSS <i class="devicon-tailwindcss-original colored"></i></p>`,
     links: [
-      { url: 'https://github.com/gusemil', icon: 'fa fa-github', label: 'GitHub' }
+      { url: 'https://github.com/gusemil/FossReads', icon: 'fa fa-github', label: 'GitHub' }
     ]
   },
   {
