@@ -1,0 +1,3 @@
+# The treasure generator is a .NET WebAssembly build: its loader checks every file against a hash,
+# so git must store and check out these files byte for byte (no line-ending conversion).
+cnc-treasuregenerator/** -text
