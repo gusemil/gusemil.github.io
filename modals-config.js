@@ -5,6 +5,16 @@
  */
 
 const MODALS_CONFIG = [
+    {
+    id: 'treasureModal',
+    title: 'RPG Treasure Generator',
+    image: 'images/treasure.png',
+    description: `A browser application (and Progressive Web App) for generating randomized treasure for the Castles & Crusades tabletop role-playing game`,
+    content: `<p>A browser application (and Progressive Web App) for generating randomized treasure for the Castles & Crusades tabletop role-playing game</p> <br> <p class="card-text text-center text-white fs-4 mt-3">This app is hosted on this site: <a href="https://gusemil.github.io/cnc-treasuregenerator/" target="_blank" rel="noopener noreferrer">Link to the live demo</a></p>`,
+    links: [
+      { url: 'https://github.com/gusemil/CnCTreasureGenerator', icon: 'fa fa-github', label: 'GitHub' }
+    ]
+  },
   {
     id: 'dungeonModal',
     title: 'The Untitled Dungeon Crawler (TBA)',
